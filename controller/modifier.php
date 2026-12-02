@@ -14,7 +14,7 @@ else{
             header("location : modifier.php");
             exit;
         }
-        $f= new film($_POST["titre"],$_POST["realisateur"],$_POST["genre"],$_POST["duree"],$_POST["note"]);
+        $f= new film($id,$_POST["titre"],$_POST["realisateur"],$_POST["genre"],$_POST["duree"],$_POST["note"]);
         $res = $gsf->modifierfilm($f,$id);
         $_SESSION["message"]="Film modifie avec succes";
         header("location : liste.php");

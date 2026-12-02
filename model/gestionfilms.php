@@ -11,7 +11,7 @@ class gestionfilms{
     
     public function listerfilms($motcle){
         if ($motcle!=""){
-            $req="SELECT * FROM film WHERE titre LIKE %{$motcle}% ORDER BY titre;";
+            $req="SELECT * FROM film WHERE titre LIKE '%{$motcle}%' ORDER BY titre;";
         }else{
             $req="SELECT * FROM film ORDER BY titre;";
         }
@@ -38,7 +38,7 @@ class gestionfilms{
         return $this->pdo->exec($req);
     }
     public function notemoyenne($motcle){
-        $req="SELECT AVG(note) FROM film WHERE titre LIKE %{$motcle}% ;";
+        $req="SELECT AVG(note) FROM film WHERE titre LIKE '%{$motcle}%' ;";
         $res=$this->pdo->query($req);
         $tabfilm=$res->fetch(PDO::FETCH_NUM);
         if ($tabfilm){

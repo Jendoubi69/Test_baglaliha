@@ -1,14 +1,14 @@
 <?php
-require_once "../model/gestionutilisateur.php";
-$gsu=new getsionutilisateurs();
 session_start();
+require_once "../model/gestionutilisateurs.php";
+$gsu=new gestionutilisateurs();
 $error="";
 if (isset($_POST["ok"])){
-    $nom=$gsu->verifer($_POST["login"],$_POST["mdp"]);
+    $nom=$gsu->verifier($_POST["login"],$_POST["mdp"]);
     if ($nom){
         $_SESSION["nom"]=$nom;
         $_SESSION["visites"]=0;
-        header("location : liste.php");
+        header("Location : liste.php");
         exit;
     }else{
         $error="eror";

@@ -1,12 +1,13 @@
 <?php
 class film {
-    private $titre,$realisateur,$genre,$duree,$note;
+    private $id,$titre,$realisateur,$genre,$duree,$note;
 
-    public function __construct($titre,$realisateur,$genre,$duree,$note){
+    public function __construct($id,$titre,$realisateur,$genre,$duree,$note){
+        $this->id=$id;
         $this->titre=$titre;
         $this->realisateur=$realisateur;
         $this->genre=$genre;
-        $this->durre=$duree;
+        $this->duree=$duree;
         $this->note=$note;
     }
 

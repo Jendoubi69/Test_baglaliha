@@ -9,7 +9,7 @@ if (!isset($_SESSION["nom"])){
     $id=$_GET["id"];
     $film=$gsf->obtenirfilm($id);
     $res=$gsf->supprimerfilm($id);
-    $_SESSION["message"]="le film <{$film[1]}> est supprimer";
+    $_SESSION["message"]="le film <{$film->titre}> est supprimer";
     include "../controller/liste.php";
 }
 include "../view/supprimer.php";

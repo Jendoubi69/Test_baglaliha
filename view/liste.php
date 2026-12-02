@@ -28,13 +28,13 @@ ob_start();
         foreach ($films as $film){
             ?> 
             <tr>
-                <td><?= $film["titre"] ?></td>
-                <td><?= $film["realisateur"] ?></td>
-                <td><?= $film["genre"] ?></td>
-                <td><?= $film["duree"] ?></td>
-                <td><?= $film["note"] ?></td>
-                <td><a href="../controller/modifier.php?id={$film['id']}">modifier</a>
-                <a href="../controller/supprimer.php?id={$film['id']}">supprimer</a></td>
+                <td><?= $film->titre ?></td>
+                <td><?= $film->realisateur ?></td>
+                <td><?= $film->genre ?></td>
+                <td><?= $film->duree ?></td>
+                <td><?= $film->note ?></td>
+                <td><a href="../controller/modifier.php?id={$film->id}">modifier</a>
+                <a href="../controller/supprimer.php?id={$film->id}">supprimer</a></td>
             </tr>
             <?php
         }
